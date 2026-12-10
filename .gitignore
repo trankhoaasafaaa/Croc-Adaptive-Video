@@ -44,3 +44,6 @@ croc2
 
 # Local adaptive video demo runs
 /.croc-demo/
+
+# Windows Zone.Identifier metadata
+*:Zone.Identifier
